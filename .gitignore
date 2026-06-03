@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv_tf/
+env/
+ENV/
+.venv/
+
+# VS Code
+.vscode/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Logs, databases, and local files
+*.log
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Models and large binary files
+Model/
+*.h5
+*.hdf5
